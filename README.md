@@ -11,14 +11,14 @@ Você precisa do app do Claude (aba **Code**) ou do Claude Code no terminal.
 No terminal:
 
 ```bash
-claude plugin marketplace add nandaota/quartel-plugins
+claude plugin marketplace add https://github.com/nandaota/quartel-plugins.git
 ```
 
 ```bash
 claude plugin install intentive@quartel
 ```
 
-Ou, dentro de uma sessão do Claude Code, digite `/plugin marketplace add nandaota/quartel-plugins` e depois `/plugin install intentive@quartel`.
+Ou, dentro de uma sessão do Claude Code, digite `/plugin marketplace add https://github.com/nandaota/quartel-plugins.git` e depois `/plugin install intentive@quartel`.
 
 Depois abra uma sessão em qualquer pasta e rode `/intentive:configurar`. O Claude pergunta o seu nome, cria a sua área de trabalho em `Documentos/Claude Projetos/Intentive` e confere o que falta neste computador (navegador para captura, Python, conectores de imagem, Dropbox).
 
