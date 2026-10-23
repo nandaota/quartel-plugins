@@ -1,0 +1,14 @@
+{
+  "name": "quartel",
+  "description": "Plugins da Quartel Design",
+  "owner": {
+    "name": "Quartel Design"
+  },
+  "plugins": [
+    {
+      "name": "intentive",
+      "source": "./plugins/intentive",
+      "description": "Direção criativa da Quartel: do briefing à apresentação de marca refinada, com o crítico e os critérios da Quartel."
+    }
+  ]
+}
