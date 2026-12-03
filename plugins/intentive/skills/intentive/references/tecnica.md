@@ -69,10 +69,13 @@ O painel de navegador do app é pequeno demais para julgar refino. Use `scripts/
 
 ## Logo em código
 
+- Fonte única: os SVGs aprovados na pasta `marca/` do projeto. Todo gerador (apresentação, cartazes, telas, exportação) lê esses arquivos e troca só as cores; nenhum script guarda geometria própria do logo. Ao criar uma variação, salve-a primeiro como arquivo na `marca/` e só então use. Depois de gerar, compare o logo ampliado com o arquivo oficial.
+
 - Use os vetores originais do cliente (`<g id>` em `<defs>`, `<use href>`), em pedaços (letras, barra, ©) quando o elemento precisa esticar.
 - Exemplo de medida de logo (botão de interruptor): centro a ~0,497 × altura da barra a partir da borda direita; raio 0,29 × altura da barra. Recorte com `mask: radial-gradient(...)` para o fundo aparecer de verdade.
 - Logo sobre mockup: posicione em `cqw` do container da foto e use `mix-blend-mode: multiply` para a textura do tecido/papel atravessar; reflexo de vidro com a própria foto em `screen` e baixa opacidade.
 - Contorno fino: SVG com os paths inline e `vector-effect: non-scaling-stroke` em cada path (em `<use>` não funciona).
+- Quina arredondada feita com traço da mesma cor (`stroke-linejoin: round`) faz parte do desenho do logo. Ao converter `fill`/`stroke` em `style`, junte tudo num atributo só: com dois `style` na mesma tag o navegador descarta o segundo, o traço some e a quina sai pontuda. Corrija trocando pela peça oficial, nunca arredondando à mão.
 
 ## Movimento
 

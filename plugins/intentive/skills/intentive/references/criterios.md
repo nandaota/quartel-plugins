@@ -27,6 +27,10 @@ O registro da área de trabalho (`critico/registro-de-decisoes.md`) soma critér
 - Texto de faixa interpreta, não descreve o óbvio.
 - Preferências de um cliente não viram regra geral sem quem decidiu dizer que valem para todos.
 
+## Marca
+
+- O logo vem sempre do arquivo SVG aprovado do projeto: o código lê o arquivo e só troca as cores. Nunca redesenhar, recalcular geometria, montar à mão ou copiar paths de outra peça. Variação nova só entra depois de aprovada e salva como arquivo. Defeito no logo se corrige trocando pela peça oficial, nunca com ajuste pontual, para que detalhes como um raio de canto nunca tenham tamanhos diferentes.
+
 ## Peça de comunicação
 
 - Não é "foto + cor de fundo + um elemento avulso". É sistema em camadas: duas ou mais formas da marca (inclusive como máscara de foto), mais de uma foto ou a mesma em duotom da paleta, pessoa recortada saindo da forma, texto passando atrás e na frente, padrão e faixa de informação. "Eu preciso de volume, preciso de contrastes."
@@ -62,7 +66,7 @@ O registro da área de trabalho (`critico/registro-de-decisoes.md`) soma critér
 - Em colunas paralelas, o que se repete fica na mesma altura em todas, pela coluna mais longa; colunas vizinhas ocupam a largura de forma parecida.
 - Um eixo só de alinhamento. Centralização óptica mede só o que tem peso visual (título e texto), ignorando detalhes pequenos como numeração.
 - Fundo escuro de faixa leva o degradê da identidade, nunca chapado. Não troque a linguagem de forma da marca por gosto próprio (cantos arredondados continuam arredondados).
-- StoryBrand na Quartel é o manual de comunicação e posicionamento para o time interno do cliente, organizado pela pessoa que a marca seria (quem é, como se posiciona, como fala, com quem fala, como responde). Texto que o cliente lê é publicitário, mesmo quando explica o documento.
+- StoryBrand na Quartel é a narrativa e a personalidade da marca: conta a história dela e mostra, como se fosse uma pessoa, como se porta, como fala e que tom usa. É uma entrega estratégica de alto valor, escrita com autoridade. É usado sobretudo pelo time do cliente (não é publicado), mas não é um manual interno: nada de página "como usar este manual", texto dirigido a funções do time ou tom de instrução. Cada marca conta o que faz sentido para ela (símbolo, produtos, mercados, serviços), e seção que repete outra sai. Texto que o cliente lê é publicitário.
 
 ## Telas e aplicações reais
 
